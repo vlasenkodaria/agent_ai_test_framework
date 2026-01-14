@@ -1,0 +1,49 @@
+{
+  "name": "ai-test-framework",
+  "version": "1.0.0",
+  "description": "AI-powered test automation framework using Playwright and TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "build": "tsc",
+    "gen:test": "ts-node scripts/generate-test.ts",
+    "gen:test:mock": "ts-node scripts/generate-test.ts --mock",
+    "gen:test:open": "ts-node scripts/generate-test.ts --mock --open",
+    "cucumber": "cucumber-js --require-module ts-node/register --require src/step-definitions/**/*.ts features/**/*.feature",
+    "dev": "tsc --watch",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src"
+  },
+  "keywords": [
+    "testing",
+    "playwright",
+    "typescript",
+    "ai",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/parser": "^6.13.2",
+    "@typescript-eslint/eslint-plugin": "^6.13.2",
+    "prettier": "^3.1.0",
+    "ts-node": "^10.9.1",
+    "@cucumber/cucumber": "^9.6.0"
+  },
+  "devDependenciesMeta": {
+    "ts-node": {
+      "optional": false
+    }
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "openai": "^4.24.0"
+  }
+}
